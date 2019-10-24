@@ -1,0 +1,3 @@
+Welcome to the spiderForBilibili wiki!
+### 关于使用request请求
+使用requests请求某些网页/API，得到的XML文件直接使用text属性解析会因为Unicode编码的问题导致乱码，建议使用content属性获取二进制数据再进行转码
